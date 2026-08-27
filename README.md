@@ -19,3 +19,8 @@ Clean and prepare a raw dataset by handling nulls, duplicates, and inconsistent 
 - **Python:** Data manipulation and scripting.
 - **Pandas:** Used for `.drop_duplicates()`, `.fillna()`, `.dropna()`, and datetime conversions.
 - **VS Code:** IDE / Environment.
+
+## Key Learnings
+- Learned the crucial difference between `.fillna()` (for replacing text) and `.dropna()` (for removing critical missing rows).
+- Handled inconsistent date formatting by casting strings to standard `datetime` objects before reformatting to `dd-mm-yyyy`.
+- Realized the importance of stripping trailing whitespaces (`.str.strip()`) to prevent dirty text values.
