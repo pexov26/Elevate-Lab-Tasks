@@ -14,3 +14,8 @@ Clean and prepare a raw dataset by handling nulls, duplicates, and inconsistent 
    - Dropped rows missing critical analysis data in `date_added`, `rating`, and `duration`.
 4. **Text Standardization:** Stripped trailing and leading whitespaces from string columns (`title`, `listed_in`).
 5. **Date Formatting & Types:** Converted the `date_added` column to a proper `datetime` object and standardized the string format to `dd-mm-yyyy`.
+
+## Tools & Libraries Used
+- **Python:** Data manipulation and scripting.
+- **Pandas:** Used for `.drop_duplicates()`, `.fillna()`, `.dropna()`, and datetime conversions.
+- **VS Code:** IDE / Environment.
