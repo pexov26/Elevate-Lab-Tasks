@@ -1,6 +1,6 @@
 # Elevate Lab Tasks
 
-A consolidated repository of 6 Data Analytics tasks covering data cleaning, visualization, SQL database analysis, dashboards, EDA, and sales trend querying.
+A consolidated repository of 7 Data Analytics tasks covering data cleaning, visualization, SQL database analysis, dashboards, EDA, sales trend querying, and a Streamlit retail intelligence suite.
 
 ## Overview
 
@@ -12,6 +12,7 @@ A consolidated repository of 6 Data Analytics tasks covering data cleaning, visu
 | **Day 4** | [`Elevate-Day-4-Dashboard/`](./Elevate-Day-4-Dashboard) | Interactive Dashboard Export | Presentation / Dashboard Export | `interactive_dashboard.pptx`, `nteractive_dashboard.png` |
 | **Day 5** | [`Elevate-Day-5-EDA/`](./Elevate-Day-5-EDA) | Exploratory Data Analysis (EDA) | Python, Pandas, Matplotlib, Seaborn | `titanic_eda.ipynb`, `titanic_eda.pdf`, `titanic.csv` |
 | **Day 6** | [`Elevate-Day-6-SQL-Sales/`](./Elevate-Day-6-SQL-Sales) | SQL Sales Trend Analysis | SQL | `sales_analysis.sql` |
+| **Day 7** | [`Elevate-Day-7-Retail-Suite/`](./Elevate-Day-7-Retail-Suite) | Retail Intelligence Dashboard Suite | Python, Streamlit | `app.py`, `analytics_engine.py`, `data_generator.py`, `retail_dashboard.py` |
 
 ---
 
@@ -55,5 +56,11 @@ A consolidated repository of 6 Data Analytics tasks covering data cleaning, visu
 - **Key Things:**
   - Built aggregation queries using `EXTRACT(YEAR/MONTH FROM order_date)`, `COUNT(DISTINCT order_id)`, `SUM(amount)`, and `ORDER BY ... DESC LIMIT 3` for the top 3 months by sales.
   - Documented mock output trends (`2023-01` to `2023-03` and top 3 months in late 2023) plus SQL interview Q&A.
+
+### Day 7 — Retail Intelligence Suite ([`Elevate-Day-7-Retail-Suite/`](./Elevate-Day-7-Retail-Suite))
+- **Summary:** Built a modular, production-grade Streamlit analytics application to evaluate transactional retail data, monitor category performance, track inventory trends, and isolate operational drainers.
+- **Key Things:**
+  - Implemented a decoupled 5-layer architecture: `config.py` (layout/styles/config), `data_generator.py` (cached multi-year data simulation), `analytics_engine.py` (KPI/math backend), `app.py` (interactive dashboard UI/filter matrix), plus `retail_dashboard.py`.
+  - Includes project tooling/config (`requirements.txt`, `pyproject.toml`, `.flake8`, `lab.sh`) and a live demo: https://my-retail-suite-sg9kcvyrjt4qwhppo8gqbw.streamlit.app/
 
 ---
